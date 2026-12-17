@@ -2,7 +2,7 @@
 
 import Script from "next/script"
 
-const FB_PIXEL_ID = "1706940299939442"
+const FB_PIXEL_ID = "970410252670376"
 
 export function FacebookPixel() {
 
